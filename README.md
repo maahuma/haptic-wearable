@@ -48,7 +48,6 @@ Bill of Materials:
 - Flat 3.7V Pouch LiPo Battery, 500mAh–1000mAh (2) => a sleeve distributes weight much better than a wrist, allowing you to use a thin, flat smartphone-style pouch battery that slips into a sewn pocket without feeling bulky
 - JST-PH 2-Pin to USB-C Male Adapters or Power Boosters (2) => lets you power the XIAO ESP32-C3 cleanly through its USB-C port without soldering to the tiny bottom battery pads
 - Flexible Silicone-Coated DuPont Jumper Wires, Female-to-Female (1 pack) => bends comfortably with arm movement without snapping or poking through the sleeve
-- Appropriate LiPo battery (2) => same issue, very bulky
 
 Much more complicated to execute, but more potential. Might become uncomfortable and defeat the purpose because of the abundance of material.
 
